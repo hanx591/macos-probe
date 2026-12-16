@@ -1,0 +1,7 @@
+name: runner probe
+on: push
+jobs:
+  mac:
+    runs-on: macos-26
+    steps:
+      - run: uname -a
